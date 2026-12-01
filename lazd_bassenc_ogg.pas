@@ -51,7 +51,7 @@ var
 
   BASS_Encode_OGG_Start:function(handle:DWORD; options:PChar; flags:DWORD; proc:ENCODEPROC; user:Pointer): HENCODE; {$IFDEF MSWINDOWS}stdcall{$ELSE}cdecl{$ENDIF};
   BASS_Encode_OGG_StartFile:function(handle:DWORD; options:PChar; flags:DWORD; filename:PChar): HENCODE; {$IFDEF MSWINDOWS}stdcall{$ELSE}cdecl{$ENDIF};
-  BASS_Encode_OGG_NewStream:function(handle:HENCODE; options:PChar; flags:DWORD): BOOL; {$IFDEF MSWINDOWS}stdcall{$ELSE}cdecl{$ENDIF};
+  BASS_Encode_OGG_NewStream:function(handle:HENCODE; options:PChar; flags:DWORD): BOOLEAN; {$IFDEF MSWINDOWS}stdcall{$ELSE}cdecl{$ENDIF};
 
   BASS_Encode_OGG_Handle:Thandle=0;
 
